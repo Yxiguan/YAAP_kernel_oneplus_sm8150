@@ -23,7 +23,7 @@ permissions:
 jobs:
   build:
     name: arm64 build (neptune_defconfig + droidspaces)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
 
     env:
